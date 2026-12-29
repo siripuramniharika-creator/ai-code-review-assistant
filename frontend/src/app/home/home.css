@@ -1,0 +1,46 @@
+.home-main{
+    .home-header {
+        .home-header-card{
+            height:60px;
+            width:60px;
+            .header-icon{
+                font-size: 25px !important;
+                font-weight: bold !important;
+                color: white !important;
+            }
+        }
+    }
+    .home-page-card{
+        .home-page-card-title-card{
+            .home-icon{
+                color:white !important;
+            }
+        }
+        .home-page-card-subtitle{
+            font-size: 30px;
+            font-family:sans-serif;
+            margin-top: 10px;
+            background: linear-gradient(to right, navy, rgb(17, 17, 207));
+            background-clip: text;          
+            -webkit-background-clip: text; 
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+        }
+        .home-page-submit-button{
+            background: linear-gradient(to right, #172554, #1d4ed8);
+            color: white;
+            border-radius: 12px !important;
+            font-family: sans-serif;
+        }
+    }
+}
+::ng-deep .mat-mdc-input-element::placeholder {
+  color: #9CA3AF;   /* Tailwind gray-400 */
+  font-size: 14px;
+  font-weight: 500;
+  font-family: sans-serif;
+}
+
+/* .loading {
+    z-index: 9999;
+} */
